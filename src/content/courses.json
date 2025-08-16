@@ -1,0 +1,35 @@
+[
+  {
+    "id": "c1",
+    "title": "Foundations: Scratch → Python",
+    "level": "Class 8–10",
+    "price": "₹4,000",
+    "topics": [
+      "Visual coding",
+      "Python basics",
+      "Mini-games"
+    ]
+  },
+  {
+    "id": "c2",
+    "title": "Intermediate: DSA & Robotics",
+    "level": "Class 11–12",
+    "price": "₹8,000",
+    "topics": [
+      "C++ basics",
+      "Arduino projects",
+      "Website"
+    ]
+  },
+  {
+    "id": "c3",
+    "title": "Full-Stack Web Dev",
+    "level": "Diploma/Graduate",
+    "price": "₹18,000",
+    "topics": [
+      "React",
+      "Node.js",
+      "Databases"
+    ]
+  }
+]

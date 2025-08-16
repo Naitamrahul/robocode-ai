@@ -1,0 +1,20 @@
+[
+  {
+    "id": "p1",
+    "title": "Obstacle Avoiding Robot",
+    "desc": "Ultrasonic + Arduino; build and demo",
+    "tag": "Robotics"
+  },
+  {
+    "id": "p2",
+    "title": "Portfolio Website",
+    "desc": "React site to show projects",
+    "tag": "Web"
+  },
+  {
+    "id": "p3",
+    "title": "Digit Classifier",
+    "desc": "Python + ML project",
+    "tag": "AI"
+  }
+]
